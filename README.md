@@ -8,7 +8,7 @@
 
 - **[AbhyasAI](https://abhyas-ai-ten.vercel.app/)** — A Gemini and Qdrant study tutor that answers questions from PDFs, webpages, and captioned videos. It also generates source-based practice tests.
 - **[AI Interviewer](https://ai-interviewer-ashen-chi.vercel.app/)** — Voice and text interviews with role-based questions and feedback, plus candidate and recruiter workspaces.
-- **[Agentic workflows](https://gaurav-sharma-portfolio-blush.vercel.app/projects#agent-workflows)** — At Crux Sphere Technology, I built a workflow planner and visual editor with tool calls, branching, and human approval steps.
+- **Agentic workflows** — At Crux Sphere Technology, I built a workflow planner and visual editor with tool calls, branching, and human approval steps.
 
 ### Skills
 
